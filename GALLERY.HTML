@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMM PHOTOS - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>EMM PHOTOS</h2>
+        <button id="logout-button">Logout</button>
+    </nav>
+
+    <main class="gallery">
+        <h1>Welcome to EMM PHOTOS</h1>
+        <p>Explore and share beautiful photographs.</p>
+
+        <input type="file" id="photo-upload" accept="image/*">
+        <button id="upload-button">Upload Photo</button>
+
+        <div id="photo-gallery"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="gallery.js"></script>
+
+</body>
+</html>
